@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live et chrono – MRCP</title>
+  <meta name="description" content="Live YouTube de la piste du Mini Racing Club Palois et chrono du jour.">
+  <link rel="icon" href="assets/img/logo-mrcp.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur">
+      <a class="entete__logo" href="index.html"><img src="assets/img/logo-mrcp.png" alt="MRCP – Accueil" width="379" height="124"></a>
+      <nav class="nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="live.html" aria-current="page">Live</a></li>
+          <li><a href="calendrier.html">Calendrier</a></li>
+          <li><a href="adhesion.html">Adhésion</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <div class="titre-page"><div class="conteneur">
+      <h1>Live et chrono</h1>
+      <p>La piste en direct, en principe de 8h à 20h.</p>
+    </div></div>
+
+    <section id="live">
+      <div class="conteneur">
+        <h2>En direct</h2>
+        <div class="video" id="lecteur-live">
+          <iframe src="https://www.youtube.com/embed/live_stream?channel=UCIzJAAUF3gJn5-x7nEO-UTQ"
+                  title="Live YouTube de la piste MRCP" loading="lazy"
+                  allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="hors-live" id="hors-live" hidden>
+          <h3>Pas de live en cours</h3>
+          <p>Le live tourne en principe de 8h à 20h. Retrouvez les vidéos du club sur la chaîne YouTube.</p>
+        </div>
+        <p>Le lecteur reste noir ou indique une vidéo indisponible ? Le live est peut-être coupé :
+          <a href="https://www.youtube.com/channel/UCIzJAAUF3gJn5-x7nEO-UTQ" target="_blank" rel="noopener">ouvrir la chaîne YouTube du MRCP</a>.</p>
+      </div>
+    </section>
+
+    <section id="chrono">
+      <div class="conteneur">
+        <h2>Chrono du jour</h2>
+        <div class="carte">
+          <p>Les temps de la journée sont consultables sur le dashboard MRCP.</p>
+          <!-- À COMPLÉTER : remplacer href par l'URL publique du dashboard MRCP -->
+          <a class="bouton" href="#">Ouvrir le dashboard chrono</a>
+          <p><span class="a-completer">[À COMPLÉTER : URL du dashboard MRCP]</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <nav class="nav" aria-label="Navigation du pied de page">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="live.html" aria-current="page">Live</a></li>
+          <li><a href="calendrier.html">Calendrier</a></li>
+          <li><a href="adhesion.html">Adhésion</a></li>
+        </ul>
+      </nav>
+      <p>Mini Racing Club Palois (MRCP) · Pau · <a href="adhesion.html#contact">Nous contacter</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

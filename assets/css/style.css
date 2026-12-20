@@ -1,0 +1,174 @@
+/* MRCP — feuille de style commune (mobile d'abord) */
+:root {
+  --vert: #4cb828;        /* échantillonné sur le logo, éclairci pour le contraste sur noir */
+  --vert-fonce: #3a9a1c;
+  --noir: #0d0d0d;
+  --anthracite: #1f1f1f;
+  --gris: #b5b5b5;
+  --blanc: #ffffff;
+  --rayon: 10px;
+  --largeur: 1100px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  background: var(--noir);
+  color: var(--blanc);
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--vert); }
+a:hover { color: var(--blanc); }
+
+:focus-visible { outline: 3px solid var(--vert); outline-offset: 2px; }
+
+.lien-evitement {
+  position: absolute; left: -9999px; top: 0;
+  background: var(--vert); color: var(--noir); padding: .5rem 1rem; z-index: 100;
+}
+.lien-evitement:focus { left: 0; }
+
+.conteneur { width: min(100% - 2rem, var(--largeur)); margin-inline: auto; }
+
+/* ---------- En-tête ---------- */
+.entete {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--noir);
+  border-bottom: 3px solid var(--vert);
+}
+.entete .conteneur {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: .5rem; padding-block: .5rem;
+}
+.entete__logo {
+  background: var(--blanc); border-radius: 6px; padding: 2px 6px;
+}
+.entete__logo img { height: 40px; width: auto; }
+
+.nav ul {
+  display: flex; flex-wrap: wrap; gap: .25rem;
+  list-style: none; margin: 0; padding: 0;
+}
+.nav a {
+  display: block; padding: .5rem .7rem; border-radius: 6px;
+  color: var(--blanc); text-decoration: none; font-weight: 600; font-size: .95rem;
+}
+.nav a:hover { background: var(--anthracite); }
+.nav a[aria-current="page"] { background: var(--vert); color: var(--noir); }
+
+/* ---------- Bandeau ---------- */
+.bandeau {
+  text-align: center; padding: 2.5rem 0 3rem;
+  background:
+    repeating-linear-gradient(-45deg, transparent 0 22px, rgba(76,184,40,.06) 22px 44px),
+    linear-gradient(180deg, var(--anthracite), var(--noir));
+}
+.bandeau__logo {
+  background: var(--blanc); border-radius: var(--rayon);
+  padding: .75rem 1.25rem; display: inline-block; margin-bottom: 1.25rem;
+}
+.bandeau__logo img { width: min(320px, 75vw); }
+.bandeau h1 { margin: 0 0 .5rem; font-size: clamp(1.6rem, 5vw, 2.6rem); line-height: 1.2; }
+.bandeau p { color: var(--gris); margin: 0 0 1.5rem; }
+
+.titre-page {
+  padding: 2rem 0 1rem;
+  background: linear-gradient(180deg, var(--anthracite), var(--noir));
+}
+.titre-page h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.4rem); }
+.titre-page p { margin: .25rem 0 0; color: var(--gris); }
+
+/* ---------- Boutons ---------- */
+.bouton {
+  display: inline-block; padding: .75rem 1.5rem; border-radius: 999px;
+  background: var(--vert); color: var(--noir);
+  font-weight: 700; text-decoration: none; text-transform: uppercase; letter-spacing: .03em;
+}
+.bouton:hover { background: var(--blanc); color: var(--noir); }
+.bouton--contour { background: transparent; color: var(--vert); border: 2px solid var(--vert); }
+.bouton--contour:hover { background: var(--vert); color: var(--noir); }
+
+/* ---------- Sections ---------- */
+section { padding: 2rem 0; }
+h2 {
+  font-size: 1.5rem; margin: 0 0 1rem;
+  border-left: 5px solid var(--vert); padding-left: .6rem;
+}
+h3 { margin: 0 0 .4rem; }
+
+.grille {
+  display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.carte {
+  background: var(--anthracite); border-radius: var(--rayon); padding: 1.25rem;
+  border-top: 3px solid var(--vert);
+}
+.carte p:last-child { margin-bottom: 0; }
+a.carte { color: var(--blanc); text-decoration: none; display: block; }
+a.carte:hover { background: #2a2a2a; }
+a.carte h3 { color: var(--vert); }
+
+.liste-simple { padding-left: 1.2rem; }
+.liste-simple li { margin-bottom: .3rem; }
+
+/* Texte à compléter : bien visible pour ne pas être pris pour une vraie info */
+.a-completer {
+  background: #fff3b0; color: #3d3200; padding: 0 .3rem; border-radius: 3px; font-weight: 600;
+}
+
+.photo-attente {
+  aspect-ratio: 4 / 3; border: 2px dashed var(--gris); border-radius: var(--rayon);
+  display: grid; place-items: center; color: var(--gris); text-align: center; padding: 1rem;
+}
+
+/* ---------- Live ---------- */
+.video {
+  position: relative; aspect-ratio: 16 / 9; background: #000;
+  border-radius: var(--rayon); overflow: hidden; border: 2px solid var(--anthracite);
+}
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.hors-live {
+  background: var(--anthracite); border-radius: var(--rayon); padding: 2rem 1rem; text-align: center;
+}
+
+/* ---------- Calendrier ---------- */
+.evenements { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.evenement {
+  display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start;
+  background: var(--anthracite); border-radius: var(--rayon); padding: 1rem;
+}
+.evenement__date {
+  min-width: 4.5rem; text-align: center; background: var(--vert); color: var(--noir);
+  border-radius: 8px; padding: .4rem; font-weight: 800; line-height: 1.2;
+}
+.evenement__date span { display: block; font-size: .8rem; text-transform: uppercase; }
+.evenement__type { color: var(--vert); font-size: .85rem; font-weight: 700; text-transform: uppercase; }
+.evenement p { margin: .25rem 0 0; color: var(--gris); }
+
+/* ---------- Tarifs ---------- */
+table { width: 100%; border-collapse: collapse; background: var(--anthracite); border-radius: var(--rayon); overflow: hidden; }
+th, td { padding: .75rem; text-align: left; border-bottom: 1px solid #333; }
+th { background: var(--vert); color: var(--noir); }
+
+/* ---------- Pied de page ---------- */
+.pied {
+  margin-top: 2rem; padding: 2rem 0; background: var(--anthracite);
+  border-top: 3px solid var(--vert); color: var(--gris); font-size: .9rem;
+}
+.pied .nav a { color: var(--gris); font-weight: 400; }
+.pied .nav a[aria-current="page"] { color: var(--noir); }
+.pied p { margin: 1rem 0 0; }
+
+@media (min-width: 768px) {
+  .entete__logo img { height: 48px; }
+  section { padding: 3rem 0; }
+}
