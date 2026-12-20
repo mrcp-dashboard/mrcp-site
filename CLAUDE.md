@@ -83,6 +83,19 @@ présentées comme réelles.
 (bulletins vierges, règlement). Les documents internes (qui fait quoi, suivi des chantiers, captures d'administration)
 restent dans `C:\Users\33658\mrcp-site-sources`, hors du dépôt.
 
+## Travail à deux
+Alexis et Grégoire travaillent en parallèle sur la branche `main`, chacun avec son Claude Code.
+Chaque push sur `main` est publié en ligne environ une minute plus tard.
+- Avant de commencer : `git pull`. Juste avant chaque push : `git pull --rebase`.
+- Petites modifications poussées vite, pour limiter les conflits.
+- En cas de conflit : ne jamais choisir une version à l'aveugle ni écraser le travail de l'autre.
+  Montrer le conflit et demander.
+- Jamais de `git push --force`, de `reset --hard` ni de réécriture de l'historique de `main`.
+- L'en-tête et le pied de page (copiés dans les 4 pages) et `assets/css/style.css` sont partagés par tout le site :
+  prévenir avant de les modifier en profondeur.
+- Le dossier `mrcp-site-sources` n'existe que sur le PC d'Alexis : le demander à Alexis si besoin.
+- Montrer ce qui va partir et attendre l'accord avant de commiter et de pousser.
+
 ## Règles de travail
 - Petites modifications, commits clairs, en français.
 - Tester en local (`python -m http.server`) avant chaque push.
