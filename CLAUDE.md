@@ -33,6 +33,7 @@ index.html          Accueil + présentation
 live.html           Live YouTube
 chrono.html         Chrono (dashboard MRCP intégré)
 calendrier.html     Calendrier + résultats
+photos.html         Photos (pistes ; d'autres photos à venir, choisies par Alexis)
 adhesion.html       Adhésion
 contact.html        Contact, accès, horaires, bureau
 assets/css/style.css
@@ -82,7 +83,7 @@ Le menu de navigation est identique sur toutes les pages (header + footer).
 Déjà intégrés (sources : règlement intérieur, bulletins et visuels 2027) : horaires, adresse, contact, tarifs 2027,
 les trois pistes, le bureau 2027, les PDF publics.
 Dashboard chrono MRCP : https://mrcp-dashboard.github.io/mrcp-dashboard/index_v2.html#/ (routes `#/sessions`, `#/records-club`).
-Restent à fournir : nombre d'adhérents, dates du calendrier.
+Restent à fournir : dates du calendrier pas encore fixées (Challenge Chocolatine, endurance, formations).
 En attendant, utiliser des **textes de remplissage clairement marqués** `[À COMPLÉTER]`, jamais d'informations inventées
 présentées comme réelles.
 

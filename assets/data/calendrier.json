@@ -3,13 +3,13 @@
     "date": null,
     "type": "Interclub TT 1/8",
     "titre": "Challenge Chocolatine 2027",
-    "description": "[À COMPLÉTER] Date, horaires et modalités d'inscription."
+    "description": "Date pas encore fixée."
   },
   {
     "date": null,
     "type": "Endurance",
     "titre": "Endurance 8h Tamiya M-chassis",
-    "description": "[À COMPLÉTER] Date et règlement de l'épreuve."
+    "description": "Date pas encore fixée."
   },
   {
     "date": null,
@@ -19,8 +19,14 @@
   },
   {
     "date": "2027-03-07",
-    "type": "Course",
-    "titre": "Open/Promo",
-    "description": "[À COMPLÉTER] Catégories, horaires et inscription."
+    "type": "Course régionale",
+    "titre": "Régionale TT 1/8 Open/Promo",
+    "description": "TT 1/8 thermique et brushless. [À COMPLÉTER] Horaires et inscription."
+  },
+  {
+    "date": "2027-09-05",
+    "type": "Course amicale",
+    "titre": "Amicale TT 1/8",
+    "description": "TT 1/8 thermique et brushless. [À COMPLÉTER] Horaires et inscription."
   }
 ]

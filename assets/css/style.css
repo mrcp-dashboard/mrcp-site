@@ -196,3 +196,9 @@ td small { display: block; color: var(--gris-texte); }
 /* ---------- Photos des pistes ---------- */
 .carte__photo { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: calc(var(--rayon) - 2px); margin-bottom: .75rem; }
 .photo-large { width: 100%; height: auto; border-radius: var(--rayon); margin-top: 1.5rem; }
+
+/* ---------- Galerie photos ---------- */
+.galerie { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+.galerie figure { margin: 0; }
+.galerie img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--rayon); }
+.galerie figcaption { font-size: .9rem; color: var(--gris-texte); margin-top: .35rem; }
