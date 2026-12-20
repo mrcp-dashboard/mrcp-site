@@ -146,10 +146,6 @@ a.carte h3 { color: var(--vert-fonce); }
   background: var(--vert-pale); color: var(--vert-fonce); border: 1px dashed var(--vert);
   padding: 0 .3rem; border-radius: 3px; font-weight: 600;
 }
-.photo-attente {
-  aspect-ratio: 4 / 3; border: 2px dashed var(--vert); border-radius: var(--rayon); background: var(--vert-pale);
-  display: grid; place-items: center; color: var(--vert-fonce); text-align: center; padding: 1rem;
-}
 
 /* ---------- Live ---------- */
 .video { position: relative; aspect-ratio: 16 / 9; background: var(--noir); border-radius: var(--rayon); overflow: hidden; }
@@ -196,3 +192,7 @@ td small { display: block; color: var(--gris-texte); }
 /* ---------- Dashboard chrono intégré ---------- */
 .cadre-chrono { height: 80vh; min-height: 520px; margin-top: 1rem; border: 1px solid var(--gris-ligne); border-radius: var(--rayon); overflow: hidden; }
 .cadre-chrono iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* ---------- Photos des pistes ---------- */
+.carte__photo { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: calc(var(--rayon) - 2px); margin-bottom: .75rem; }
+.photo-large { width: 100%; height: auto; border-radius: var(--rayon); margin-top: 1.5rem; }

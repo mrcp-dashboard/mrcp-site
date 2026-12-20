@@ -75,14 +75,14 @@ Le menu de navigation est identique sur toutes les pages (header + footer).
 - Téléchargement des documents (`documents/` : fiche d'adhésion, règlement intérieur, renseignements).
 
 ### Contact (`contact.html`)
-- Adresse et itinéraire, horaires, bureau, liens AssoConnect et YouTube.
+- Adresse et itinéraire, horaires, bureau, liens Facebook (https://www.facebook.com/MiniRacingClubPalois), AssoConnect et YouTube.
 - Contact : `mrcp.pau.diffusion@gmail.com` (lien `mailto:`) et téléphone. Pas de formulaire nécessitant un back-end.
 
 ## Contenus
 Déjà intégrés (sources : règlement intérieur, bulletins et visuels 2027) : horaires, adresse, contact, tarifs 2027,
 les trois pistes, le bureau 2027, les PDF publics.
 Dashboard chrono MRCP : https://mrcp-dashboard.github.io/mrcp-dashboard/index_v2.html#/ (routes `#/sessions`, `#/records-club`).
-Restent à fournir : historique du club, détails et photos des pistes, dates du calendrier.
+Restent à fournir : historique du club, dates du calendrier.
 En attendant, utiliser des **textes de remplissage clairement marqués** `[À COMPLÉTER]`, jamais d'informations inventées
 présentées comme réelles.
 
