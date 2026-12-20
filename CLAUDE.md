@@ -30,9 +30,11 @@ et renvoie vers AssoConnect pour adhérer. Ne pas refaire ces fonctions ici.
 ## Arborescence
 ```
 index.html          Accueil + présentation
-live.html           Live YouTube + chrono
+live.html           Live YouTube
+chrono.html         Chrono (dashboard MRCP intégré)
 calendrier.html     Calendrier + résultats
-adhesion.html       Adhésion + contact
+adhesion.html       Adhésion
+contact.html        Contact, accès, horaires, bureau
 assets/css/style.css
 assets/js/main.js
 assets/img/         logo, photos de la piste
@@ -50,12 +52,14 @@ Le menu de navigation est identique sur toutes les pages (header + footer).
 - Horaires d'ouverture, accès et plan (lien Google Maps).
 - Encarts vers les autres pages.
 
-### Live + chrono (`live.html`)
+### Live (`live.html`)
 - Lecteur **YouTube en direct** de la chaîne du club :
   `https://www.youtube.com/embed/live_stream?channel=UCIzJAAUF3gJn5-x7nEO-UTQ`
   avec un message de repli « Pas de live en cours » et un lien vers la chaîne.
   Le live tourne en principe de 8h à 20h.
-- Rubrique **chrono du jour** : pour l'instant un simple lien vers le dashboard MRCP existant.
+
+### Chrono (`chrono.html`)
+- Le dashboard MRCP existant affiché dans une iframe, avec des liens plein écran, sessions et records.
   Phase 2 : afficher les temps en direct. Les données vivent sur le serveur local du club
   (`live_decoder_state.json`, non accessible depuis Internet). Il faudra donc d'abord les publier vers l'extérieur
   (Firebase Realtime DB, ou commit JSON régulier). Ne pas l'implémenter sans validation.
@@ -66,9 +70,12 @@ Le menu de navigation est identique sur toutes les pages (header + footer).
 - Données dans un fichier `assets/data/calendrier.json`, facile à modifier sans toucher au HTML.
 - Résultats passés : liens vers le dashboard MRCP et les pages de session existantes.
 
-### Adhésion + contact (`adhesion.html`)
+### Adhésion (`adhesion.html`)
 - Tarifs et démarche d'adhésion.
 - Téléchargement des documents (`documents/` : fiche d'adhésion, règlement intérieur, renseignements).
+
+### Contact (`contact.html`)
+- Adresse et itinéraire, horaires, bureau, liens AssoConnect et YouTube.
 - Contact : `mrcp.pau.diffusion@gmail.com` (lien `mailto:`) et téléphone. Pas de formulaire nécessitant un back-end.
 
 ## Contenus

@@ -192,3 +192,7 @@ td small { display: block; color: var(--gris-texte); }
   .entete__logo img { height: 54px; }
   section { padding: 3rem 0; }
 }
+
+/* ---------- Dashboard chrono intégré ---------- */
+.cadre-chrono { height: 80vh; min-height: 520px; margin-top: 1rem; border: 1px solid var(--gris-ligne); border-radius: var(--rayon); overflow: hidden; }
+.cadre-chrono iframe { width: 100%; height: 100%; border: 0; display: block; }
