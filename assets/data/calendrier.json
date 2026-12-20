@@ -18,9 +18,9 @@
     "description": "[À COMPLÉTER] Fréquence, horaires et public concerné."
   },
   {
-    "date": null,
+    "date": "2027-03-07",
     "type": "Course",
-    "titre": "[À COMPLÉTER] Prochaine course du club",
-    "description": "[À COMPLÉTER] Catégories, date et inscription."
+    "titre": "Open/Promo",
+    "description": "[À COMPLÉTER] Catégories, horaires et inscription."
   }
 ]
