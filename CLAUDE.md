@@ -18,7 +18,7 @@ Source : « Charte graphique MRCP » du 27/11/2026 (hors dépôt, dans `C:\Users
   vert foncé `#3E7A22` (texte vert sur fond clair), vert pâle `#EEF7E8` (mentions « à définir »),
   noir `#0B0B0B` (bandeaux), blanc (fond des pages), gris ligne `#E3E5E2` (filets).
 - Polices : Exo 2 Black italique majuscules pour les titres, Inter pour le texte.
-  Pas encore hébergées dans le dépôt : le CSS les utilise si elles sont installées, sinon polices système.
+  Hébergées dans `assets/fonts/` (woff2, sous-ensemble latin, licence OFL), aucun appel à Google Fonts.
 - Éléments : damier, barre verte dégradée sous le bloc logo, biseau vert devant chaque titre de section.
 - Logo : `assets/img/logo-mrcp.png`, toujours sur fond blanc (jamais sur noir : le buggy disparaît).
 

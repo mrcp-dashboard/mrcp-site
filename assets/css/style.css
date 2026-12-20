@@ -1,4 +1,21 @@
 /* MRCP — feuille de style commune (mobile d'abord), d'après la Charte graphique MRCP du 27/11/2026 */
+
+/* Polices de la charte, hébergées dans le site (sous-ensemble latin, licence OFL : voir assets/fonts/LISEZMOI.txt) */
+@font-face {
+  font-family: "Exo 2";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url("../fonts/exo2-black-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400 700; /* police variable : un seul fichier pour toutes les graisses */
+  font-display: swap;
+  src: url("../fonts/inter.woff2") format("woff2");
+}
+
 :root {
   --vert: #62ad3a;        /* Vert MRCP : barres, puces, accents */
   --vert-vif: #8dd45a;    /* mots forts sur fond noir */
@@ -10,7 +27,7 @@
   --gris-texte: #555;
   --rayon: 8px;
   --largeur: 1100px;
-  /* Exo 2 et Inter si installées, sinon polices système (pas de chargement externe) */
+  /* polices système en secours, le temps que Exo 2 et Inter se chargent */
   --police-titre: "Exo 2", "Arial Black", system-ui, sans-serif;
   --police-texte: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --damier: repeating-conic-gradient(var(--noir) 0 25%, var(--blanc) 0 50%) 0 0 / 16px 16px;

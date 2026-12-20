@@ -1,0 +1,10 @@
+Polices de la charte graphique MRCP, téléchargées depuis Google Fonts (sous-ensemble latin, format woff2).
+
+exo2-black-italic.woff2   Exo 2, graisse 900 (Black), italique : titres
+  Copyright 2013 The Exo 2 Project Authors (https://github.com/NDISCOVER/Exo-2.0)
+
+inter.woff2               Inter, police variable (graisses 400 à 700) : texte courant
+  Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+Ces deux polices sont distribuées sous la licence SIL Open Font License, version 1.1 :
+https://openfontlicense.org
