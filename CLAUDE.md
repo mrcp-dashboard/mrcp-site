@@ -74,7 +74,8 @@ Le menu de navigation est identique sur toutes les pages (header + footer).
 ## Contenus
 Déjà intégrés (sources : règlement intérieur, bulletins et visuels 2027) : horaires, adresse, contact, tarifs 2027,
 les trois pistes, le bureau 2027, les PDF publics.
-Restent à fournir : historique du club, détails et photos des pistes, URL du dashboard chrono, dates du calendrier.
+Dashboard chrono MRCP : https://mrcp-dashboard.github.io/mrcp-dashboard/index_v2.html#/ (routes `#/sessions`, `#/records-club`).
+Restent à fournir : historique du club, détails et photos des pistes, dates du calendrier.
 En attendant, utiliser des **textes de remplissage clairement marqués** `[À COMPLÉTER]`, jamais d'informations inventées
 présentées comme réelles.
 
