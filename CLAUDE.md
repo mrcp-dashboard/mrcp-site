@@ -82,7 +82,7 @@ Le menu de navigation est identique sur toutes les pages (header + footer).
 Déjà intégrés (sources : règlement intérieur, bulletins et visuels 2027) : horaires, adresse, contact, tarifs 2027,
 les trois pistes, le bureau 2027, les PDF publics.
 Dashboard chrono MRCP : https://mrcp-dashboard.github.io/mrcp-dashboard/index_v2.html#/ (routes `#/sessions`, `#/records-club`).
-Restent à fournir : historique du club, dates du calendrier.
+Restent à fournir : nombre d'adhérents, dates du calendrier.
 En attendant, utiliser des **textes de remplissage clairement marqués** `[À COMPLÉTER]`, jamais d'informations inventées
 présentées comme réelles.
 
