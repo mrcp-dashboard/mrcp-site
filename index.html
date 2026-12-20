@@ -4,7 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MRCP – Mini Racing Club Palois</title>
-  <meta name="description" content="Mini Racing Club Palois : club de modélisme RC à Pau. Piste bitume et tout-terrain, live, calendrier des courses et adhésion.">
+  <meta name="description" content="Mini Racing Club Palois : club de voitures radiocommandées à Pau, affilié FFVRC. Trois pistes, ouvert 7 j/7 de 8 h à 23 h, loisir ou compétition.">
+  <meta property="og:title" content="Mini Racing Club Palois">
+  <meta property="og:description" content="Club de voitures radiocommandées à Pau. Loisir ou compétition, rejoins le MRCP !">
+  <meta property="og:image" content="https://mrcp-dashboard.github.io/mrcp-site/assets/img/partage.png">
   <link rel="icon" href="assets/img/logo-mrcp.png">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -23,42 +26,60 @@
         </ul>
       </nav>
     </div>
+    <div class="barre-verte"></div>
   </header>
 
   <main id="contenu">
     <div class="bandeau">
       <div class="conteneur">
-        <div class="bandeau__logo"><img src="assets/img/logo-mrcp.png" alt="Logo du Mini Racing Club Palois" width="379" height="124"></div>
-        <h1>Mini Racing Club Palois</h1>
-        <p><span class="a-completer">[À COMPLÉTER : slogan du club]</span></p>
-        <a class="bouton" href="live.html">Voir le live</a>
+        <span class="etiquette">Pau (64) · Affilié FFVRC</span>
+        <h1>Mini Racing <span class="vif">Club Palois</span></h1>
+        <p>Loisir ou compétition, rejoins le MRCP !</p>
+        <div class="actions">
+          <a class="bouton" href="live.html">Voir le live</a>
+          <a class="bouton bouton--clair" href="adhesion.html">Adhérer</a>
+        </div>
       </div>
     </div>
+    <div class="damier"></div>
 
     <section id="club">
       <div class="conteneur">
         <h2>Le club</h2>
+        <p>Le Mini Racing Club Palois réunit à Pau les passionnés de voitures radiocommandées, en loisir comme en compétition. Le club est affilié à la FFVRC.</p>
         <p><span class="a-completer">[À COMPLÉTER : historique du club, date de création, nombre d'adhérents]</span></p>
-        <p><span class="a-completer">[À COMPLÉTER : esprit du club, accueil des débutants, ambiance]</span></p>
+        <h3>Le bureau 2027</h3>
+        <ul class="liste">
+          <li>Président : Grégoire Barroso</li>
+          <li>Secrétaire : Alexis Dufau Cazenave</li>
+          <li>Trésorier : Vincent Décla</li>
+        </ul>
       </div>
     </section>
 
-    <section id="piste">
+    <section id="pistes">
       <div class="conteneur">
-        <h2>La piste</h2>
+        <h2>Trois pistes</h2>
         <div class="grille">
-          <div class="carte">
+          <div class="carte carte--noire">
+            <div class="piste__echelle">1/10</div>
             <h3>Bitume</h3>
-            <p><span class="a-completer">[À COMPLÉTER : longueur, revêtement, équipements]</span></p>
+            <p><span class="a-completer">[À COMPLÉTER : longueur, revêtement]</span></p>
           </div>
-          <div class="carte">
-            <h3>Tout-terrain (TT)</h3>
-            <p><span class="a-completer">[À COMPLÉTER : longueur, type de sol, sauts]</span></p>
+          <div class="carte carte--noire">
+            <div class="piste__echelle">1/10</div>
+            <h3>Tout-terrain</h3>
+            <p><span class="a-completer">[À COMPLÉTER : longueur, type de sol]</span></p>
+          </div>
+          <div class="carte carte--noire">
+            <div class="piste__echelle">1/8</div>
+            <h3>Tout-terrain</h3>
+            <p><span class="a-completer">[À COMPLÉTER : longueur, type de sol]</span></p>
           </div>
         </div>
-        <div class="grille" style="margin-top:1rem">
+        <div class="grille">
           <div class="photo-attente">[À COMPLÉTER : photo de la piste bitume]</div>
-          <div class="photo-attente">[À COMPLÉTER : photo de la piste TT]</div>
+          <div class="photo-attente">[À COMPLÉTER : photo des pistes TT]</div>
         </div>
       </div>
     </section>
@@ -69,7 +90,7 @@
         <div class="grille">
           <div class="carte"><h3>TT 1/8</h3><p>Thermique et électrique.</p></div>
           <div class="carte"><h3>TT 1/10</h3><p>2 roues motrices et 4 roues motrices.</p></div>
-          <div class="carte"><h3>Tamiya M-chassis</h3><p>Petites tractions et propulsions sur bitume.</p></div>
+          <div class="carte"><h3>Tamiya M-chassis</h3><p>Petites voitures de piste sur bitume.</p></div>
         </div>
       </div>
     </section>
@@ -79,14 +100,22 @@
         <h2>Horaires et accès</h2>
         <div class="grille">
           <div class="carte">
-            <h3>Horaires d'ouverture</h3>
-            <p><span class="a-completer">[À COMPLÉTER : jours et horaires]</span></p>
+            <h3>Horaires</h3>
+            <p class="gros">Tous les jours, de 8 h à 23 h</p>
+            <p class="discret">La piste est fermée lors des journées de travaux, des journées d'organisation et des compétitions. Selon les événements, les horaires peuvent changer.</p>
           </div>
           <div class="carte">
-            <h3>Accès</h3>
-            <p><span class="a-completer">[À COMPLÉTER : adresse de la piste]</span></p>
-            <!-- À COMPLÉTER : remplacer href par le lien Google Maps de la piste -->
-            <a class="bouton bouton--contour" href="https://www.google.com/maps/search/?api=1&amp;query=Pau" target="_blank" rel="noopener">Voir sur Google Maps</a>
+            <h3>Adresse</h3>
+            <p>Mini Racing Club Palois<br>Avenue du Corps Franc Pommiès<br>64000 Pau</p>
+            <a class="bouton" href="https://www.google.com/maps/search/?api=1&amp;query=Avenue+du+Corps+Franc+Pommi%C3%A8s+64000+Pau" target="_blank" rel="noopener">Itinéraire Google Maps</a>
+          </div>
+          <div class="carte">
+            <h3>Bon à savoir</h3>
+            <ul class="liste">
+              <li>La piste est réservée aux adhérents, avec un badge nominatif.</li>
+              <li>Pilote extérieur licencié FFVRC ? Journée roulage à 10 €, avec l'accord d'un membre du bureau.</li>
+              <li>Garez-vous sur le parking extérieur : le chemin d'accès doit rester libre pour les secours.</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -98,13 +127,14 @@
         <div class="grille">
           <a class="carte" href="live.html"><h3>Live et chrono</h3><p>La piste en direct sur YouTube et les temps du jour.</p></a>
           <a class="carte" href="calendrier.html"><h3>Calendrier</h3><p>Courses, endurances, formations et résultats.</p></a>
-          <a class="carte" href="adhesion.html"><h3>Adhésion</h3><p>Tarifs, documents et contact.</p></a>
+          <a class="carte" href="adhesion.html"><h3>Adhésion</h3><p>Tarifs 2027, bulletins, règlement et contact.</p></a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="pied">
+    <div class="damier"></div>
     <div class="conteneur">
       <nav class="nav" aria-label="Navigation du pied de page">
         <ul>
@@ -114,7 +144,9 @@
           <li><a href="adhesion.html">Adhésion</a></li>
         </ul>
       </nav>
-      <p>Mini Racing Club Palois (MRCP) · Pau · <a href="adhesion.html#contact">Nous contacter</a></p>
+      <p>Mini Racing Club Palois · Avenue du Corps Franc Pommiès, 64000 Pau<br>
+        <a href="tel:+33687750142">06 87 75 01 42</a> · <a href="mailto:mrcp.pau.diffusion@gmail.com">mrcp.pau.diffusion@gmail.com</a> ·
+        <a href="https://mini-racing-club-palois.assoconnect.com/page/1708849-presentation" target="_blank" rel="noopener">Espace adhérents (AssoConnect)</a></p>
     </div>
   </footer>
 

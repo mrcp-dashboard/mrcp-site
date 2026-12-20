@@ -13,10 +13,19 @@ Langue du site : français.
 - Accessibilité : bons contrastes, textes alternatifs sur les images, navigation au clavier.
 
 ## Charte graphique
-- Couleurs du logo MRCP : **vert course** (environ `#3fbf3f`, à ajuster sur le logo), **noir** (`#0d0d0d`), **blanc**.
-  Accent secondaire possible : un gris anthracite pour les fonds de cartes.
-- Ambiance course, sportive et dynamique, sans surcharge.
-- Logo : `assets/img/logo-mrcp.png`, fourni par Alexis.
+Source : « Charte graphique MRCP » du 27/11/2026 (hors dépôt, dans `C:\Users\33658\mrcp-site-sources`).
+- Couleurs : vert MRCP `#62AD3A` (accents), vert vif `#8DD45A` (mots forts sur fond noir),
+  vert foncé `#3E7A22` (texte vert sur fond clair), vert pâle `#EEF7E8` (mentions « à définir »),
+  noir `#0B0B0B` (bandeaux), blanc (fond des pages), gris ligne `#E3E5E2` (filets).
+- Polices : Exo 2 Black italique majuscules pour les titres, Inter pour le texte.
+  Pas encore hébergées dans le dépôt : le CSS les utilise si elles sont installées, sinon polices système.
+- Éléments : damier, barre verte dégradée sous le bloc logo, biseau vert devant chaque titre de section.
+- Logo : `assets/img/logo-mrcp.png`, toujours sur fond blanc (jamais sur noir : le buggy disparaît).
+
+## AssoConnect
+Le club a aussi un site AssoConnect : https://mini-racing-club-palois.assoconnect.com/page/1708849-presentation
+Il reste l'outil d'adhésion en ligne, de paiement et de gestion des membres. Notre site est la vitrine
+et renvoie vers AssoConnect pour adhérer. Ne pas refaire ces fonctions ici.
 
 ## Arborescence
 ```
@@ -27,7 +36,7 @@ adhesion.html       Adhésion + contact
 assets/css/style.css
 assets/js/main.js
 assets/img/         logo, photos de la piste
-documents/          PDF du club (règlement, fiche d'adhésion, renseignements…)
+documents/          PDF publics du club (bulletins, autorisation parentale, règlement intérieur)
 ```
 Le menu de navigation est identique sur toutes les pages (header + footer).
 
@@ -60,12 +69,18 @@ Le menu de navigation est identique sur toutes les pages (header + footer).
 ### Adhésion + contact (`adhesion.html`)
 - Tarifs et démarche d'adhésion.
 - Téléchargement des documents (`documents/` : fiche d'adhésion, règlement intérieur, renseignements).
-- Contact : adresse Gmail du club (à fournir) via un lien `mailto:`. Pas de formulaire nécessitant un back-end.
+- Contact : `mrcp.pau.diffusion@gmail.com` (lien `mailto:`) et téléphone. Pas de formulaire nécessitant un back-end.
 
-## Contenus à fournir par Alexis
-Horaires, tarifs, adresse, texte de présentation, photos et PDF existants (règlements, fiche d'adhésion, renseignements).
+## Contenus
+Déjà intégrés (sources : règlement intérieur, bulletins et visuels 2027) : horaires, adresse, contact, tarifs 2027,
+les trois pistes, le bureau 2027, les PDF publics.
+Restent à fournir : historique du club, détails et photos des pistes, URL du dashboard chrono, dates du calendrier.
 En attendant, utiliser des **textes de remplissage clairement marqués** `[À COMPLÉTER]`, jamais d'informations inventées
 présentées comme réelles.
+
+**Le dépôt est public et `documents/` est publié** : n'y mettre que des documents destinés au public
+(bulletins vierges, règlement). Les documents internes (qui fait quoi, suivi des chantiers, captures d'administration)
+restent dans `C:\Users\33658\mrcp-site-sources`, hors du dépôt.
 
 ## Règles de travail
 - Petites modifications, commits clairs, en français.
