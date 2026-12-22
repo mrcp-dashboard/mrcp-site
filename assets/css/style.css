@@ -129,6 +129,7 @@ h3 { margin: 0 0 .4rem; font-size: 1.15rem; }
 .carte p:last-child { margin-bottom: 0; }
 .carte--noire { background: var(--noir); color: var(--blanc); border: 0; }
 .carte--noire h3 { color: var(--vert-vif); }
+.carte--noire a:not(.bouton) { color: var(--vert-vif); } /* lien lisible sur fond noir */
 a.carte { color: var(--noir); text-decoration: none; display: block; border-left: 4px solid var(--vert); }
 a.carte:hover { background: var(--vert-pale); }
 a.carte h3 { color: var(--vert-fonce); }
