@@ -45,6 +45,17 @@ if (liste) {
         li.querySelector('.evenement__type').textContent = e.type || '';
         li.querySelector('h3').textContent = e.titre;
         li.querySelector('p').textContent = e.description || '';
+        // Lien optionnel (ex. inscription FFVRC) : https uniquement, ouvert dans un nouvel onglet.
+        if (e.lien && /^https:\/\//.test(e.lien.url || '')) {
+          const p = document.createElement('p');
+          const a = document.createElement('a');
+          a.href = e.lien.url;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = e.lien.texte || e.lien.url;
+          p.append(a);
+          li.querySelector('h3').parentElement.append(p);
+        }
         return li;
       }));
     })

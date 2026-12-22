@@ -21,12 +21,20 @@
     "date": "2027-03-07",
     "type": "Course régionale",
     "titre": "Régionale TT 1/8 Open/Promo",
-    "description": "TT 1/8 thermique et brushless. [À COMPLÉTER] Horaires et inscription."
+    "description": "TT 1/8 thermique et brushless.",
+    "lien": {
+      "url": "https://inscriptions.ffvrc.fr/",
+      "texte": "S'inscrire sur le site de la FFVRC"
+    }
   },
   {
     "date": "2027-09-05",
     "type": "Course amicale",
     "titre": "Amicale TT 1/8",
-    "description": "TT 1/8 thermique et brushless. [À COMPLÉTER] Horaires et inscription."
+    "description": "TT 1/8 thermique et brushless.",
+    "lien": {
+      "url": "https://inscriptions.ffvrc.fr/",
+      "texte": "S'inscrire sur le site de la FFVRC"
+    }
   }
 ]
